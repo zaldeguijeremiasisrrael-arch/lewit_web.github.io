@@ -1,0 +1,8 @@
+LEWIT - DEMO DE PROPIEDADES
+
+Abrí index.html para ver el sitio principal.
+Las seis tarjetas del catálogo abren una ficha HTML independiente.
+Dentro de cada ficha, usá “Volver a propiedades” para regresar al catálogo.
+
+Importante: imágenes, datos y precios son ilustrativos.
+Mantené la carpeta propiedades junto a index.html para que funcionen los enlaces.
